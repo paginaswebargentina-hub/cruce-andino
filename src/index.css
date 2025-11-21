@@ -1,0 +1,11 @@
+/* Tailwind Directives - Necesarias para que los estilos funcionen */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Añadir aquí cualquier CSS base global si fuera necesario */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
